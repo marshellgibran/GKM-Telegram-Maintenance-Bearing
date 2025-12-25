@@ -1,0 +1,42 @@
+[
+  {
+    "id": "EXT L3 Z1",
+    "motor": "Motor Exhaust Line 3 Zone 1",
+    "bearing": "6308 ZZ",
+    "last_replacement": "2025-12-25",
+    "notified_8": false,
+    "notified_10": false
+  },
+  {
+    "id": "EXT L3 Z2",
+    "motor": "Motor Exhaust Line 3 Zone 2",
+    "bearing": "6308 ZZ",
+    "last_replacement": "2025-12-25",
+    "notified_8": false,
+    "notified_10": false
+  },
+  {
+    "id": "EXT L3 Z3",
+    "motor": "Motor Exhaust Line 3 Zone 3",
+    "bearing": "6308 ZZ",
+    "last_replacement": "2025-12-25",
+    "notified_8": false,
+    "notified_10": false
+  },
+  {
+    "id": "EXT L3 Z4",
+    "motor": "Motor Exhaust Line 3 Zone 4",
+    "bearing": "6308 ZZ",
+    "last_replacement": "2024-05-15",
+    "notified_8": true,
+    "notified_10": true
+  },
+  {
+    "id": "EXT L3 Z5",
+    "motor": "Motor Exhaust Line 3 Zone 5",
+    "bearing": "6308 ZZ",
+    "last_replacement": "2025-03-15",
+    "notified_8": true,
+    "notified_10": false
+  }
+]
